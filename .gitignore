@@ -1,0 +1,14 @@
+# данные соревнования
+*.csv
+
+# промежуточные артефакты и локальные модели
+runs/
+rerank_data/
+ai-forever/
+models/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
