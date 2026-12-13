@@ -813,9 +813,9 @@ def main():
     print("\n=== Итоговая проверка на отложенном val.csv (argmax) ===")
     print_metrics(compute_metrics(val_holdout, decode_argmax(val_holdout, ho_cands)))
 
-    (out_dir / "oof_cands.json").write_text(json.dumps(oof_cands, ensure_ascii=False))
-    (out_dir / "val_cands.json").write_text(json.dumps(ho_cands, ensure_ascii=False))
-    (out_dir / "test_cands.json").write_text(json.dumps(te_cands, ensure_ascii=False))
+    (out_dir / "oof_cands.json").write_text(json.dumps(oof_cands, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "val_cands.json").write_text(json.dumps(ho_cands, ensure_ascii=False), encoding="utf-8")
+    (out_dir / "test_cands.json").write_text(json.dumps(te_cands, ensure_ascii=False), encoding="utf-8")
 
 
 if __name__ == "__main__":
